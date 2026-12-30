@@ -21,7 +21,7 @@ Soy un desarrollador de aplicaciones junior con un enfoque en el desarrollo back
 <h2>🔧 Tecnologías Conocidas</h2>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,vscode,unity,java,cs,python,mysql,git,github,docker,figma,postman,bash,linux&perline=12" />
+    <img src="https://skillicons.dev/icons?i=androidstudio,vscode,unity,java,cs,python,mysql,postgres,git,docker,bash,linux&perline=12" />
   </a>
 </p>
 
